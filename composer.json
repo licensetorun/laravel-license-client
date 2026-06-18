@@ -1,0 +1,31 @@
+{
+    "name": "licensetorun/laravel-license-client",
+    "description": "Drop-in Laravel client for Licensetorun.com — activate, validate and auto-update your product against the licensing API.",
+    "keywords": ["laravel", "licensing", "license", "saas", "licensetorun"],
+    "license": "MIT",
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "illuminate/http": "^10.0|^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0|^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Licensetorun\\LicenseClient\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Licensetorun\\LicenseClient\\LicensingServiceProvider"
+            ],
+            "aliases": {
+                "License": "Licensetorun\\LicenseClient\\Facades\\License"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
